@@ -1,0 +1,15 @@
+bin/
+obj/
+.build-refs/
+.vs/
+.idea/
+__pycache__/
+*.pyc
+*.dll
+*.exe
+*.pdb
+*.zip
+*.user
+config.json
+.DS_Store
+Thumbs.db

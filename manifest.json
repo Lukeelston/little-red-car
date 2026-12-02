@@ -1,0 +1,10 @@
+{
+  "Name": "Little Red Car",
+  "Author": "Luke Elston",
+  "Version": "1.0.0",
+  "Description": "A callable little red car. Press V outdoors, hop in, and drive with the usual controls.",
+  "UniqueID": "Luke.LittleRedCar",
+  "EntryDll": "LittleRedCar.dll",
+  "MinimumApiVersion": "4.5.2",
+  "UpdateKeys": []
+}
